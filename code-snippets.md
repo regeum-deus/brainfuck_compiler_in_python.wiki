@@ -131,4 +131,5 @@ repeat the above until complete
 ++++++.
 ```
 the above code prints "you"
+you could also use the generate_text.py in the main branch to generate the text for you
 ***
