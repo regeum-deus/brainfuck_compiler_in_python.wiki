@@ -20,8 +20,8 @@ source: https://stackoverflow.com/questions/62887182/how-can-i-duplicate-a-cell-
 ## ASCII codes
 DEC | HEX | CHARACTER
 -- | -- | --
-10 | 0x0A |
-32 | 0x20 | <SPACE>
+10 | 0x0A | (NEW LINE)
+32 | 0x20 | (SPACE)
 33 | 0x21 | !
 34 | 0x22 | ”
 35 | 0x23 | #
