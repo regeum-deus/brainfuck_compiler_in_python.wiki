@@ -133,3 +133,12 @@ repeat the above until complete
 the above code prints "you"
 you could also use the generate_text.py in the main branch to generate the text for you
 ***
+## initiate a series of cells
+```
+>>>>>>- set the end of your series to 0 minus how much you wish to increment (add how much you want to decrement if you are decrementing)
+[
+  >+
+]
+```
+once the pointer reaches the end and increments (or decrements) it should cancel out to zero closing the loop
+***
