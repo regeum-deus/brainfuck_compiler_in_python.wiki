@@ -136,6 +136,7 @@ you could also use the generate_text.py in the main branch to generate the text 
 ## initiate a series of cells
 ```
 >>>>>>- set the end of your series to 0 minus how much you wish to increment (add how much you want to decrement if you are decrementing)
+<<<<<<
 [
   >+
 ]
